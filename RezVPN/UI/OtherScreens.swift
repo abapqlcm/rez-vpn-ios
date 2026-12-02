@@ -381,7 +381,7 @@ struct ActivityScreen: View {
                     SessionRow(s: s).padding(.horizontal, 16).padding(.vertical, 4)
                 }
                 SectionLabel(text: "Diagnostics")
-                ActionRow(vector: RezVectors.Log, title: "strongSwan log", subtitle: "Detailed IKEv2 log of the VPN service") {
+                ActionRow(vector: RezVectors.Log, title: "VPN log", subtitle: "Detailed IKEv2 log of the VPN service") {
                     // iOS: the system IKEv2 log is not exposed to apps; show the in-app log
                     LogViewerBridge.open()
                 }
@@ -477,9 +477,6 @@ struct SettingsScreen: View {
                         .tint(RezColors.teal)
                 }
                 SectionLabel(text: "About")
-                ActionRow(vector: RezVectors.Info, title: "Open source licenses",
-                          subtitle: "IKEv2 (Apple NetworkExtension), imagery credits, fonts and libraries",
-                          onClick: onOpenLicenses)
                 Text("REZ VPN \(RezAppInfo.version) \u{2022} IKEv2 \u{2022} iOS")
                     .rez(11, .regular, RezColors.muted)
                     .padding(.horizontal, 20)

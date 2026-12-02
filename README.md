@@ -17,3 +17,7 @@ CI (`.github/workflows/ios.yml`) builds on every push to `main`, captures simula
 See the latest release. The IPA is unsigned: use TrollStore, or sign it with your own Apple Developer account (the Personal VPN entitlement needs a paid account).
 
 Android app: https://github.com/abapqlcm/rez-vpn-android
+
+## Credits
+
+REZ VPN started as a fork of the [strongSwan](https://www.strongswan.org) Android client (GPLv2 or later). The iOS port uses Apple's built-in IKEv2 client and ships no strongSwan code. Earth imagery: NASA Blue Marble. Font: Inter Tight (SIL OFL 1.1).
